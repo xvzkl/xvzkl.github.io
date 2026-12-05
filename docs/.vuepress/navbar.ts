@@ -15,7 +15,7 @@ export default defineNavbarConfig([
     text: '笔记',
     items: [
       { text: '示例', link: '/demo/README.md' },
-      { icon: 'mr:qq1',text: 'Vue', link: '/xvzk/README.md' },
+      { icon: 'mr:qq1',text: 'Vue', link: '/教程/README.md' },
     ]
     
   },

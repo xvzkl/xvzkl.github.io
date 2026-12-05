@@ -49,11 +49,11 @@ const demoDoc = defineCollection({
 })
 
 
-const lujing = '/GitHub/'
+const lujing = '/教程/'
 
 const GitHubDoc = defineCollection({
   type: 'doc',
-  dir: 'GitHub',
+  dir: '教程',
   linkPrefix: '/xvzk',
   title: '指南',
   sidebarCollapsed: false, // 顶层分组默认展开
