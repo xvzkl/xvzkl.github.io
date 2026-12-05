@@ -54,7 +54,7 @@ const lujing = '/教程/'
 const GitHubDoc = defineCollection({
   type: 'doc',
   dir: '教程',
-  linkPrefix: '/xvzk',
+  linkPrefix: '/教程',
   title: '指南',
   sidebarCollapsed: false, // 顶层分组默认展开
 
