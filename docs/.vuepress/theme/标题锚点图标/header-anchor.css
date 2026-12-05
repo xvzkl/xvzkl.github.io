@@ -1,0 +1,58 @@
+/* ==========================================================================
+ * 标题锚点符号自定义图标（独立提取版）
+ * 来源：D:\Github 1\docs\.vuepress\theme\styles\flat-card.css 第 61–108 行
+ * 适用：VuePress 2 + Plume 主题（选择器依赖 .vp-doc a.header-anchor 结构）
+ *
+ * 功能：
+ *   1. 用自定义 SVG 图标替换标题默认的「#」锚点符号
+ *   2. 亮色模式图标为黑色，暗色模式自动变白色（mask 遮罩实现，与图标本身颜色无关）
+ *   3. 扩大锚点悬停区域：从文字延伸到图标最右侧，消除间隙处悬停图标消失的问题
+ * ========================================================================== */
+
+:root {
+  /* 图标与标题文字的距离（支持 em / px），改这里即可调整间距 */
+  --vp-header-anchor-offset: 1.15em;
+  /* 图片图标尺寸 */
+  --vp-header-anchor-size: 18px;
+  /* 锚点图标路径：默认读取站点 public 目录下的 link.svg。
+   * 换图标时把新 SVG 放进 public，再改这里的路径即可 */
+  --header-anchor-icon: url('/link.svg');
+}
+
+/* 扩大锚点的悬停区域：从文字延伸到图标最右侧，消除间隙处悬停图标消失的问题 */
+.vp-doc a.header-anchor {
+  padding-right: calc(var(--vp-header-anchor-offset) + var(--vp-header-anchor-size));
+  /* 负 margin 抵消占位，不影响标题排版 */
+  margin-right: calc(-1 * (var(--vp-header-anchor-offset) + var(--vp-header-anchor-size)));
+}
+
+/* 用 background-image 引用外部图片（svg / png 均可），尺寸 100% 可控 */
+.vp-doc a.header-anchor:only-child::before,
+.vp-doc a.header-anchor:only-child:focus-visible::before {
+  content: "";
+  display: inline-block;
+  width: var(--vp-header-anchor-size);
+  height: var(--vp-header-anchor-size);
+  margin-left: 8px;
+  vertical-align: middle;
+
+  /* 亮色模式：黑色图标（图标实际颜色由这里决定，SVG 只作遮罩形状） */
+  background-color: #000000;
+
+  /* 引入图标：mask 遮罩，只取 SVG 的形状 */
+  -webkit-mask: var(--header-anchor-icon) no-repeat center / contain;
+  mask: var(--header-anchor-icon) no-repeat center / contain;
+
+  /* 悬停区域扩大后，图标贴在元素最右侧 */
+  left: auto;
+  right: 0;
+  /* 垂直方向相对标题居中 */
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* 深色模式：白色图标 */
+[data-theme="dark"] .vp-doc a.header-anchor:only-child::before,
+[data-theme="dark"] .vp-doc a.header-anchor:only-child:focus-visible::before {
+  background-color: #ffffff;
+}

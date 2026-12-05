@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   t="1790343060169"
+   class="icon"
+   viewBox="0 0 767.90002 853.29999"
+   version="1.1"
+   p-id="11635"
+   width="11.998438"
+   height="13.332812"
+   id="svg5"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs5" />
+  <path
+     d="M 213.3,-2.8311323e-6 H 554.6 A 213.6,213.6 0 0 1 767.9,213.3 V 640 A 213.6,213.6 0 0 1 554.6,853.3 H 213.3 A 213.6,213.6 0 0 1 -7.3577286e-7,640 V 213.4 A 213.6,213.6 0 0 1 213.3,0.09999717 Z M 554.6,768 a 128,128 0 0 0 128,-128 V 213.4 A 128,128 0 0 0 554.6,85.399997 H 213.3 A 128,128 0 0 0 85.299999,213.4 V 640.1 A 128,128 0 0 0 213.3,768.1 Z"
+     fill="currentColor"
+     p-id="11636"
+     id="path1"
+     style="fill:currentColor" />
+  <path
+     d="m 192,192 m 42.7,0 h 42.7 q 42.7,0 42.7,42.7 v 42.7 q 0,42.7 -42.7,42.7 H 234.7 Q 192,320.1 192,277.4 V 234.7 Q 192,192 234.7,192 Z"
+     fill="currentColor"
+     p-id="11637"
+     id="path2"
+     style="fill:currentColor" />
+  <path
+     d="m 192,405.4 m 38.4,0 h 307.2 q 38.4,0 38.4,38.4 v 0 q 0,38.4 -38.4,38.4 H 230.4 q -38.4,0 -38.4,-38.4 v 0 q 0,-38.4 38.4,-38.4 z"
+     fill="currentColor"
+     p-id="11638"
+     id="path3"
+     style="fill:currentColor" />
+  <path
+     d="m 192,576 m 38.4,0 h 307.2 q 38.4,0 38.4,38.4 v 0 q 0,38.4 -38.4,38.4 H 230.4 q -38.4,0 -38.4,-38.4 v 0 Q 192,576 230.4,576 Z"
+     fill="currentColor"
+     p-id="11639"
+     id="path4"
+     style="fill:currentColor" />
+  <path
+     d="m 405.3,213.4 m 38.4,0 h 93.9 q 38.4,0 38.4,38.4 v 0 q 0,38.4 -38.4,38.4 h -93.9 q -38.4,0 -38.4,-38.4 v 0 q 0,-38.4 38.4,-38.4 z"
+     fill="currentColor"
+     p-id="11640"
+     id="path5"
+     style="fill:currentColor" />
+</svg>

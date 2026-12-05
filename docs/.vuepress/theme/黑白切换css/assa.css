@@ -1,0 +1,14 @@
+[data-theme="dark"] .footer-xvzk {
+  /* 暗色模式：浅色文字 */
+  background-color: #ffffff;
+}
+
+[data-theme="light"] img[src="/data/mr_sunset.svg"] {
+  filter: invert(0); /* 如果SVG本身是白的，可以加这个 */
+ 
+}
+
+[data-theme="dark"] img[src="/data/mr_sunset.svg"] {
+  filter: invert(1); /* 将黑色 SVG 瞬间反转为白色 */
+
+}

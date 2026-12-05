@@ -1,0 +1,47 @@
+/* ==========================================================================
+ * 页脚头像组件（独立提取版）
+ * 来源：D:\Github 1\docs\.vuepress\theme\styles\flat-card.css 第 113–137 行
+ * 适用：VuePress 2 + Plume 主题（依赖主题 footer.message 渲染 HTML 的能力）
+ *
+ * 原理：页脚放一个空 <span class="footer-xvzk">，用 CSS mask 遮罩把指定图片
+ *       的形状「印」在页脚上；亮色模式印黑色，暗色模式印白色。
+ *       图片本身的颜色无关紧要，只取形状。
+ *
+ * 配套：
+ *   - 图标文件 mr_row.svg 放到站点 public/data/ 下
+ *   - 主题配置 footer.message: '<span class="footer-xvzk"></span>'
+ *   - 可选：bottomlog.js 的 initIcpIcon() 在运行时切换图标
+ * ========================================================================== */
+
+:root {
+  /* 页脚头像图标路径（默认值）。
+   * 原项目此变量完全由 bottomlog.js 在运行时设置；这里补了 CSS 默认值，
+   * 即使不引入 JS 也能正常显示。引入 initIcpIcon() 后会在 <html> 上覆盖此值 */
+  --icp-icon-light: url('/data/mr_row.svg');
+}
+
+/* ============ 页脚头像组件 ============ */
+.footer-xvzk {
+  --avatar-width: 100px;
+  --avatar-height: 50px;
+  --avatar-margin-left: 8px;
+  --avatar-vertical-align: middle;
+
+  display: inline-block;
+  width: var(--avatar-width);
+  height: var(--avatar-height);
+  margin-left: var(--avatar-margin-left);
+  vertical-align: var(--avatar-vertical-align);
+
+  /* 亮色模式：深色文字（图标实际颜色由这里决定，图片只作遮罩形状） */
+  background-color: #000000;
+
+  /* 关键：这里直接赋值，浏览器会自动把 var() 里的 url() 解析出来 */
+  -webkit-mask: var(--icp-icon-light) no-repeat center / contain;
+  mask: var(--icp-icon-light) no-repeat center / contain;
+}
+
+[data-theme="dark"] .footer-xvzk {
+  /* 暗色模式：浅色文字 */
+  background-color: #ffffff;
+}
